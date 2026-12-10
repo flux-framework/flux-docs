@@ -83,7 +83,7 @@ provides resource accounting and priority management.
 Flux Projects
 -------------
 
-Complete documentation for the core Flux projects:
+Explore Flux projects and community-supported tools:
 
 .. grid:: 4
    :gutter: 2
@@ -108,7 +108,28 @@ Complete documentation for the core Flux projects:
 
       Security framework for multi-user support with job signing and the IMP setuid helper
 
-**See also:** :doc:`flux-pmix, flux-coral2, dyad, and other projects <projects>`
+   .. grid-item-card:: flux-pmix
+      :link: https://github.com/flux-framework/flux-pmix
+
+      PMIx support for launching OpenMPI applications and running Flux on PMIx-capable systems
+
+   .. grid-item-card:: flux-coral2
+      :link: https://flux-framework.readthedocs.io/projects/flux-coral2/en/latest/
+
+      Flux plugins and scripts for Department of Energy CORAL2 systems
+
+   .. grid-item-card:: dyad
+      :link: https://dyad.readthedocs.io/en/latest/
+
+      Transparent data synchronization and transfer between producer and consumer jobs
+
+   .. grid-item-card:: Community Supported Projects
+      :link: community-projects
+      :link-type: doc
+
+      Tools and integrations contributed by the Flux community
+
+**See also:** :doc:`Project overview <projects>`
 
 .. toctree::
    :maxdepth: 1
@@ -121,6 +142,7 @@ Complete documentation for the core Flux projects:
    glossary
    contributing
    projects
+   community-projects
    tables/comparison-table
 
 -----------
